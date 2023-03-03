@@ -21,9 +21,9 @@ NetCDF, G++ and so on...
 6. `sudo apt-get install libnetcdf-dev`
 
 ### Workflow
-1. `ld -lnetcdf --verbose` (to check if the netcdf lib exists in the system)
-2. `ld -lnetcdf_c++ --verbose` (to check if the netcdf_c++ lib exists in the system)
-3. `doxygen Doxyfile` (by default creates documentation in the html subdirectory in /docs) (there is no Doxyfile...)
+1. Optional: `ld -lnetcdf --verbose` (to check if the netcdf lib exists in the system)
+2. Optional: `ld -lnetcdf_c++ --verbose` (to check if the netcdf_c++ lib exists in the system)
+3. `doxygen Doxyfile` (by default creates documentation in `docs/html`)
 4. `make clean`
-5. `make` - by default will produce the peatdostem executable
+5. `make` - by default will produce the `peatdostem` executable
 6. `./peatdostem` and the computation begins...
