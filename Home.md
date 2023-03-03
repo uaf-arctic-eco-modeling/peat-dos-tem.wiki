@@ -3,9 +3,9 @@ Welcome to the peat-dos-tem wiki!
 The following are years-old instructions (circa 2017) pulled from the Run_in_virtual_machine.pdf file and updated slightly (but not thoroughly tested)
 
 ### Setup
-NetCDF, G++ and so on...
-1. Install VirtualBox ([VB Downloads](https://www.virtualbox.org/wiki/Downloads)) -> Gives VirtualBox application
-2. Install Vagrant ([link](https://www.vagrantup.com/downloads.html)) -> gives vagrant command in terminal
+Prerequisites: NetCDF, G++, etc.
+1. Install VirtualBox ([VB Downloads](https://www.virtualbox.org/wiki/Downloads))
+2. Install Vagrant ([link](https://www.vagrantup.com/downloads.html))
 3. Create new folder and copy your C++ project there
 4. Go to this folder and run: `vagrant init ubuntu/trusty64` (should create the Vagrantfile)
 5. `vagrant up` (should download the box from ubuntu cloud and soon after start up the machine -> may take soooome time)
